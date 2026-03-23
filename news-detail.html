@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新闻详情 - 智云科技</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/news.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+  <header class="site-header">
+        <div class="header-container">
+            <!-- 左侧：Logo + 公司名称 -->
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <div class="company-name">
+                    <h1 class="company-title">智云科技</h1>
+                    <p class="company-subtitle">Zhiyun Tech</p>
+                </div>
+            </div>
+
+            <!-- 右侧：导航菜单 -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">首页</a></li>
+                    <li class="nav-item"><a href="product.html" class="nav-link">产品中心</a></li>
+                    <li class="nav-item"><a href="solutions.html" class="nav-link">解决方案</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">关于我们</a></li>
+                      <li class="nav-item"><a href="news.html" class="nav-link active">新闻动态</a></li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link login-btn">
+                            <i class="fas fa-user"></i>
+                            登录
+                        </a>
+                    </li>
+                </ul>
+                
+                <!-- 移动端汉堡菜单按钮 -->
+                <button class="hamburger-btn" id="hamburgerBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+
+    <main class="news-detail-main">
+        <!-- 新闻详情内容 -->
+        <article class="news-detail">
+            <div class="container">
+                <!-- 面包屑导航 -->
+                <nav class="breadcrumb">
+                    <a href="index.html">首页</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <a href="news.html">新闻动态</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span id="currentCategory">荣誉奖项</span>
+                </nav>
+
+                <!-- 新闻标题区 -->
+                <header class="detail-header">
+                    <div class="news-category-tag" id="newsCategory">荣誉奖项</div>
+                    <h1 class="news-title" id="newsTitle">智云科技荣获"年度技术创新奖"</h1>
+                    <div class="news-meta">
+                        <span class="meta-item">
+                            <i class="far fa-calendar"></i>
+                            <span id="newsDate">2025年12月10日</span>
+                        </span>
+                        <span class="meta-item">
+                            <i class="far fa-user"></i>
+                            <span id="newsAuthor">发布人：张伟</span>
+                        </span>
+                        <span class="meta-item">
+                            <i class="far fa-eye"></i>
+                            <span id="newsViews">1528</span> 浏览
+                        </span>
+                        <span class="meta-item">
+                            <i class="far fa-comment"></i>
+                            <span id="newsComments">12</span> 评论
+                        </span>
+                    </div>
+                </header>
+
+                <!-- 新闻封面图 -->
+                <div class="news-cover">
+                    <img src="images/new1.png" alt="技术创新奖颁奖典礼" id="newsCover">
+                    <div class="cover-caption" id="coverCaption">
+                        2025中国云计算技术创新峰会颁奖现场
+                    </div>
+                </div>
+
+                <!-- 新闻正文 -->
+                <div class="news-content" id="newsContent">
+                    <div class="content-wrapper">
+                        <p>在刚刚结束的"2025中国云计算技术创新峰会"上，智云科技凭借其在企业级云安全解决方案方面的创新突破，荣获"年度技术创新奖"。这是对公司技术研发实力的高度认可，也是对我们持续创新的最好肯定。</p>
+                        
+                        <h2>技术创新引领行业发展</h2>
+                        <p>智云科技自成立以来，始终将技术创新作为企业发展的核心动力。公司每年将超过30%的营收投入研发，建立了由150余名技术专家组成的研发团队。此次获奖的云安全解决方案，采用了创新的零信任架构和AI驱动的威胁检测技术，为企业数据安全提供了全方位的保护。</p>
+                        
+                        <blockquote>
+                            <p>"这个奖项是对我们技术团队辛勤工作的最好回报，也是对智云科技技术实力的认可。我们将继续坚持技术创新，为客户提供更安全、更可靠的云服务。"</p>
+                            <footer>—— 张伟，智云科技创始人兼CEO</footer>
+                        </blockquote>
+                        
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80" alt="技术研发中心">
+                            <div class="image-caption">智云科技技术研发中心</div>
+                        </div>
+                        
+                        <h2>解决方案亮点</h2>
+                        <ul>
+                            <li><strong>零信任安全架构：</strong>基于身份验证的动态访问控制，确保每项请求都经过严格验证</li>
+                            <li><strong>AI智能防护：</strong>采用机器学习算法，实时检测异常行为，误报率降低60%</li>
+                            <li><strong>一体化管理：</strong>统一的安全管理平台，简化运维复杂度</li>
+                            <li><strong>合规性保障：</strong>符合ISO27001、GDPR等国际安全标准</li>
+                        </ul>
+                        
+                        <h2>客户评价</h2>
+                        <div class="customer-quote">
+                            <div class="quote-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p>"采用智云科技的云安全解决方案后，我们的数据安全水平得到了显著提升，系统可用性达到99.99%，安全事件响应时间缩短了70%。"</p>
+                            <div class="quote-author">
+                                <strong>李经理</strong>
+                                <span>某大型金融机构技术总监</span>
+                            </div>
+                        </div>
+                        
+                        <h2>未来规划</h2>
+                        <p>未来，智云科技将继续加大在云计算、人工智能、边缘计算等领域的研发投入，计划在未来三年内推出更多创新的企业级解决方案。公司已经与清华大学、中科院等研究机构建立深度合作，共同推动云计算技术的发展。</p>
+                        
+                        <div class="key-achievements">
+                            <h3>主要成就</h3>
+                            <div class="achievement-grid">
+                                <div class="achievement-item">
+                                    <div class="achievement-icon">
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <div class="achievement-content">
+                                        <div class="achievement-number">5000+</div>
+                                        <div class="achievement-label">服务企业客户</div>
+                                    </div>
+                                </div>
+                                <div class="achievement-item">
+                                    <div class="achievement-icon">
+                                        <i class="fas fa-certificate"></i>
+                                    </div>
+                                    <div class="achievement-content">
+                                        <div class="achievement-number">100+</div>
+                                        <div class="achievement-label">技术专利</div>
+                                    </div>
+                                </div>
+                                <div class="achievement-item">
+                                    <div class="achievement-icon">
+                                        <i class="fas fa-award"></i>
+                                    </div>
+                                    <div class="achievement-content">
+                                        <div class="achievement-number">20+</div>
+                                        <div class="achievement-label">行业奖项</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="news-keywords">
+                            <strong>关键词：</strong>
+                            <span class="keyword">云计算</span>
+                            <span class="keyword">技术创新</span>
+                            <span class="keyword">行业奖项</span>
+                            <span class="keyword">数据安全</span>
+                            <span class="keyword">企业服务</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 分享功能 -->
+                <div class="news-share">
+                    <span class="share-label">分享到：</span>
+                    <div class="share-buttons">
+                        <button class="share-btn wechat">
+                            <i class="fab fa-weixin"></i>
+                        </button>
+                        <button class="share-btn weibo">
+                            <i class="fab fa-weibo"></i>
+                        </button>
+                        <button class="share-btn qq">
+                            <i class="fab fa-qq"></i>
+                        </button>
+                        <button class="share-btn link">
+                            <i class="fas fa-link"></i>
+                            复制链接
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 上一篇/下一篇导航 -->
+                <div class="news-navigation">
+                    <a href="news-detail.html?id=2" class="nav-link prev-link">
+                        <i class="fas fa-arrow-left"></i>
+                        <div class="nav-content">
+                            <span class="nav-label">上一篇</span>
+                            <span class="nav-title">新一代云安全解决方案正式发布</span>
+                        </div>
+                    </a>
+                    <a href="news-detail.html?id=3" class="nav-link next-link">
+                        <div class="nav-content">
+                            <span class="nav-label">下一篇</span>
+                            <span class="nav-title">与清华大学共建AI联合实验室</span>
+                        </div>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- 相关新闻 -->
+                <div class="related-news">
+                    <h3 class="related-title">相关新闻</h3>
+                    <div class="related-grid">
+                        <article class="related-card">
+                            <div class="related-image">
+                                <img src="images/new2.png" alt="云安全解决方案">
+                            </div>
+                            <div class="related-content">
+                                <h4>新一代云安全解决方案正式发布</h4>
+                                <p>智云科技正式发布新一代云安全解决方案"CloudGuard Pro"，性能提升40%...</p>
+                                <a href="news-detail.html?id=2">阅读更多</a>
+                            </div>
+                        </article>
+                        
+                        <article class="related-card">
+                            <div class="related-image">
+                                <img src="images/new3.png" alt="AI实验室">
+                            </div>
+                            <div class="related-content">
+                                <h4>与清华大学共建AI联合实验室</h4>
+                                <p>智云科技与清华大学计算机学院签署战略合作协议，共同建立AI联合实验室...</p>
+                                <a href="news-detail.html?id=3">阅读更多</a>
+                            </div>
+                        </article>
+                        
+                        <article class="related-card">
+                            <div class="related-image">
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80" alt="数据中心">
+                            </div>
+                            <div class="related-content">
+                                <h4>智云科技数据中心通过Tier III认证</h4>
+                                <p>公司最新数据中心通过Uptime Institute Tier III设计认证，可用性达99.982%...</p>
+                                <a href="#">阅读更多</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- 评论区域 -->
+                <div class="comments-section">
+                    <h3 class="comments-title">评论 <span id="commentCount">(12)</span></h3>
+                    
+                    <!-- 评论表单 -->
+                    <form class="comment-form">
+                        <div class="comment-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="comment-input-group">
+                            <textarea placeholder="写下您的评论..." rows="3" required></textarea>
+                            <div class="comment-actions">
+                                <button type="submit" class="submit-comment">发表评论</button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- 评论列表 -->
+                    <div class="comments-list">
+                        <!-- 评论1 -->
+                        <div class="comment-item">
+                            <div class="comment-avatar">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="用户头像">
+                            </div>
+                            <div class="comment-content">
+                                <div class="comment-header">
+                                    <strong class="comment-author">王技术</strong>
+                                    <span class="comment-time">2小时前</span>
+                                </div>
+                                <p class="comment-text">恭喜智云科技！作为合作伙伴，我们一直使用你们的云服务，安全性和稳定性都非常出色。</p>
+                                <div class="comment-actions">
+                                    <button class="comment-like">
+                                        <i class="far fa-thumbs-up"></i> 24
+                                    </button>
+                                    <button class="comment-reply">回复</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 评论2 -->
+                        <div class="comment-item">
+                            <div class="comment-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="用户头像">
+                            </div>
+                            <div class="comment-content">
+                                <div class="comment-header">
+                                    <strong class="comment-author">云安全爱好者</strong>
+                                    <span class="comment-time">5小时前</span>
+                                </div>
+                                <p class="comment-text">零信任架构确实是未来的趋势，期待看到智云科技更多的技术创新！</p>
+                                <div class="comment-actions">
+                                    <button class="comment-like">
+                                        <i class="far fa-thumbs-up"></i> 18
+                                    </button>
+                                    <button class="comment-reply">回复</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+
+   <footer class="site-footer">
+    <div class="footer-top">
+        <div class="container">
+            <!-- 4栏网格 -->
+            <div class="footer-grid">
+                <!-- 栏1：关于我们 -->
+                <div class="footer-column">
+                    <h3 class="footer-title">
+                        <i class="fas fa-building"></i>
+                        关于我们
+                    </h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">公司简介</a></li>
+                        <li><a href="about.html#culture">企业文化</a></li>
+                        <li><a href="about.html#honor">荣誉资质</a></li>
+                        <li><a href="about.html#team">团队介绍</a></li>
+                        <li><a href="jobs.html">加入我们</a></li>
+                        <li><a href="news.html">新闻动态</a></li>
+                    </ul>
+                    
+                    <div class="company-intro">
+                        <p>智云科技成立于2015年，专注于为企业提供云计算、数据安全、人工智能等数字化转型解决方案。</p>
+                    </div>
+                </div>
+
+                <!-- 栏2：产品服务 -->
+                <div class="footer-column">
+                    <h3 class="footer-title">
+                        <i class="fas fa-cube"></i>
+                        产品服务
+                    </h3>
+                    <ul class="footer-links">
+                        <li><a href="product.html#cloud">云计算服务</a></li>
+                        <li><a href="product.html#security">数据安全</a></li>
+                        <li><a href="product.html#ai">AI智能平台</a></li>
+                        <li><a href="product.html#hybrid">混合云解决方案</a></li>
+                        <li><a href="product.html#storage">云存储</a></li>
+                        <li><a href="product.html#backup">数据备份与容灾</a></li>
+                    </ul>
+                    
+                    <div class="product-hotline">
+                        <div class="hotline-item">
+                            <i class="fas fa-headset"></i>
+                            <div>
+                                <div class="hotline-label">产品咨询</div>
+                                <div class="hotline-number">400-888-1234</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 栏3：解决方案 -->
+                <div class="footer-column">
+                    <h3 class="footer-title">
+                        <i class="fas fa-lightbulb"></i>
+                        解决方案
+                    </h3>
+                    <ul class="footer-links">
+                        <li><a href="solutions.html#finance">金融行业解决方案</a></li>
+                        <li><a href="solutions.html#education">教育行业解决方案</a></li>
+                        <li><a href="solutions.html#medical">医疗行业解决方案</a></li>
+                        <li><a href="solutions.html#government">政府行业解决方案</a></li>
+                        <li><a href="solutions.html#manufacturing">制造业解决方案</a></li>
+                        <li><a href="solutions.html#retail">零售业解决方案</a></li>
+                    </ul>
+                    
+                    <div class="solution-tags">
+                        <span class="solution-tag">数字化转型</span>
+                        <span class="solution-tag">上云咨询</span>
+                        <span class="solution-tag">架构优化</span>
+                        <span class="solution-tag">安全评估</span>
+                    </div>
+                </div>
+
+                <!-- 栏4：联系我们 -->
+                <div class="footer-column">
+                    <h3 class="footer-title">
+                        <i class="fas fa-address-card"></i>
+                        联系我们
+                    </h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <div class="contact-label">总部地址</div>
+                                <div class="contact-value">北京市海淀区中关村软件园A座18层</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <div class="contact-label">服务热线</div>
+                                <div class="contact-value">400-888-5678</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <div class="contact-label">商务合作</div>
+                                <div class="contact-value">business@zhiyun-tech.com</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <div class="contact-label">工作时间</div>
+                                <div class="contact-value">周一至周五 9:00-18:00</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 联系表单入口 -->
+                    <!--  -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 社交媒体和工具 -->
+    <div class="footer-middle">
+        <div class="container">
+            <div class="footer-middle-content">
+                <!-- 社交媒体 -->
+                <div class="social-media">
+                    <h4 class="social-title">关注我们</h4>
+                    <div class="social-icons">
+                        <a href="https://weibo.com" class="social-icon" title="微博">
+                            <i class="fab fa-weibo"></i>
+                        </a>
+                        <a href="https://weixin.com" class="social-icon" title="微信公众号">
+                            <i class="fab fa-weixin"></i>
+                        </a>
+                        <a href="https://linkedin.com" class="social-icon" title="领英">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com" class="social-icon" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://twitter.com" class="social-icon" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                
+                
+                <!-- 网站工具 -->
+                <div class="footer-tools">
+                    <a href="sitemap.html" class="footer-tool">
+                        <i class="fas fa-sitemap"></i>
+                        网站地图
+                    </a>
+                    <a href="help.html" class="footer-tool">
+                        <i class="fas fa-question-circle"></i>
+                        帮助中心
+                    </a>
+                    <a href="download.html" class="footer-tool">
+                        <i class="fas fa-download"></i>
+                        资料下载
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 版权信息 -->
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="footer-bottom-content">
+                <div class="copyright">
+                    <p>&copy; 2015-2025 智云科技有限公司 版权所有</p>
+                    <p>京ICP备202500001号 | 京公网安备 11010802012345号</p>
+                </div>
+                
+                <div class="footer-legal">
+                    <a href="privacy.html">隐私政策</a>
+                    <span class="separator">|</span>
+                    <a href="terms.html">使用条款</a>
+                    <span class="separator">|</span>
+                    <a href="disclaimer.html">免责声明</a>
+                    <span class="separator">|</span>
+                    <a href="cookies.html">Cookie政策</a>
+                </div>
+                
+                <div class="footer-security">
+                    <div class="security-badges">
+                        <span class="security-badge" title="可信网站认证">
+                            <i class="fas fa-shield-alt"></i>
+                            可信网站
+                        </span>
+                        <span class="security-badge" title="SSL安全加密">
+                            <i class="fas fa-lock"></i>
+                            SSL加密
+                        </span>
+                        <span class="security-badge" title="ISO27001认证">
+                            <i class="fas fa-certificate"></i>
+                            ISO27001
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/news-detail.js"></script>
+</body>
+</html>

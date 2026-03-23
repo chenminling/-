@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录 - 智云科技</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+ 
+</head>
+<body>
+    <!-- 登录框容器 -->
+    <div class="login-container">
+        <!-- 登录头部 -->
+        <div class="login-header">
+            <div class="login-logo">
+                <i class="fas fa-cloud"></i>
+            </div>
+            <h1>智云科技</h1>
+            <p>专业的企业级云服务平台</p>
+        </div>
+
+        <!-- 登录表单 -->
+        <form class="login-form" id="loginForm" novalidate>
+            <!-- 账号输入 -->
+            <div class="form-group">
+                <label for="username">账号</label>
+                <div class="input-with-icon">
+                    <input 
+                        type="text" 
+                        id="username" 
+                        name="username"
+                        placeholder="请输入邮箱/手机号/用户名"
+                        required>
+                </div>
+                <div class="error-message" id="usernameError"></div>
+            </div>
+            
+            <!-- 密码输入 -->
+            <div class="form-group">
+                <label for="password">密码</label>
+                <div class="input-with-icon">
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password"
+                        placeholder="请输入密码"
+                        required>
+                    <button type="button" class="password-toggle" id="togglePassword">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <div class="error-message" id="passwordError"></div>
+            </div>
+            
+            <!-- 验证码 -->
+            <div class="form-group">
+                <label for="captcha">验证码</label>
+                <div class="captcha-container">
+                    <input 
+                        type="text" 
+                        id="captcha" 
+                        name="captcha"
+                        placeholder="请输入验证码"
+                        required
+                        maxlength="4">
+                    <div class="captcha-image" id="captchaImage">
+                        <!-- 验证码图片由JS生成 -->
+                    </div>
+                </div>
+                <div class="error-message" id="captchaError"></div>
+            </div>
+            
+            <!-- 选项 -->
+            <div class="form-options">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="rememberMe" name="rememberMe">
+                    <span class="checkmark"></span>
+                    记住密码
+                </label>
+                <a href="#" class="forgot-password">忘记密码？</a>
+            </div>
+            
+            <!-- 登录按钮 -->
+            <button type="submit" class="submit-btn" id="submitBtn">
+                <span class="btn-text">登录</span>
+                <div class="loading-spinner" id="loadingSpinner">
+                    <i class="fas fa-spinner fa-spin"></i>
+                </div>
+            </button>
+        </form>
+
+        <!-- 底部链接 -->
+        <div class="login-links">
+            <span>还没有账号？</span>
+            <a href="register.html">立即注册</a>
+            <span>|</span>
+            <a href="index.html">返回首页</a>
+        </div>
+    </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

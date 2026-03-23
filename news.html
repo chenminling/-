@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新闻动态 - 智云科技</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/news.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+        <div class="header-container">
+            <!-- 左侧：Logo + 公司名称 -->
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <div class="company-name">
+                    <h1 class="company-title">智云科技</h1>
+                    <p class="company-subtitle">Zhiyun Tech</p>
+                </div>
+            </div>
+
+            <!-- 右侧：导航菜单 -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">首页</a></li>
+                    <li class="nav-item"><a href="product.html" class="nav-link">产品中心</a></li>
+                    <li class="nav-item"><a href="solutions.html" class="nav-link">解决方案</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">关于我们</a></li>
+                      <li class="nav-item"><a href="news.html" class="nav-link active">新闻动态</a></li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link login-btn">
+                            <i class="fas fa-user"></i>
+                            登录
+                        </a>
+                    </li>
+                </ul>
+                
+                <!-- 移动端汉堡菜单按钮 -->
+                <button class="hamburger-btn" id="hamburgerBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+
+    <main class="news-main">
+        <!-- 页面横幅 -->
+        <section class="news-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">新闻动态</h1>
+                    <p class="hero-subtitle">了解智云科技最新动态与行业前沿资讯</p>
+                    <p class="hero-desc">
+                        关注我们的发展历程、产品更新、技术突破和行业洞察
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 新闻筛选 -->
+        <section class="news-filters">
+            <div class="container">
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-category="all">全部新闻</button>
+                    <button class="filter-tab" data-category="award">荣誉奖项</button>
+                    <button class="filter-tab" data-category="product">产品发布</button>
+                    <button class="filter-tab" data-category="cooperation">战略合作</button>
+                    <button class="filter-tab" data-category="technology">技术动态</button>
+                    <button class="filter-tab" data-category="industry">行业资讯</button>
+                </div>
+                
+                <div class="search-box">
+                    <input type="text" class="search-input" placeholder="搜索新闻...">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 新闻列表 -->
+        <section class="news-list-section">
+            <div class="container">
+                <div class="news-list-header">
+                    <h2 class="section-title">最新动态</h2>
+                    <div class="news-stats">
+                        <span id="newsCount">12</span> 篇新闻
+                    </div>
+                </div>
+
+                <div class="news-grid" id="newsGrid">
+                    <!-- 新闻卡片将通过JS动态生成 -->
+                </div>
+
+                <!-- 分页 -->
+                <div class="pagination">
+                    <button class="page-btn prev-btn" disabled>
+                        <i class="fas fa-chevron-left"></i>
+                        上一页
+                    </button>
+                    <div class="page-numbers">
+                        <button class="page-number active">1</button>
+                        <button class="page-number">2</button>
+                        <button class="page-number">3</button>
+                        <span class="page-ellipsis">...</span>
+                        <button class="page-number">5</button>
+                    </div>
+                    <button class="page-btn next-btn">
+                        下一页
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 热门新闻 -->
+        <section class="hot-news-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">热门新闻</h2>
+                    <p class="section-subtitle">读者最关注的动态</p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="hot-news-grid">
+                    <!-- 热门新闻1 -->
+                    <div class="hot-news-card">
+                        <div class="hot-rank">1</div>
+                        <div class="hot-content">
+                            <h3 class="hot-title">智云科技荣获"年度技术创新奖"</h3>
+                            <div class="hot-meta">
+                                <span class="hot-date">2025-12-10</span>
+                                <span class="hot-views">
+                                    <i class="far fa-eye"></i> 1528
+                                </span>
+                            </div>
+                        </div>
+                        <a href="news-detail.html?id=1" class="hot-link">查看</a>
+                    </div>
+
+                    <!-- 热门新闻2 -->
+                    <div class="hot-news-card">
+                        <div class="hot-rank">2</div>
+                        <div class="hot-content">
+                            <h3 class="hot-title">新一代云安全解决方案正式发布</h3>
+                            <div class="hot-meta">
+                                <span class="hot-date">2025-11-25</span>
+                                <span class="hot-views">
+                                    <i class="far fa-eye"></i> 2037
+                                </span>
+                            </div>
+                        </div>
+                        <a href="news-detail.html?id=2" class="hot-link">查看</a>
+                    </div>
+
+                    <!-- 热门新闻3 -->
+                    <div class="hot-news-card">
+                        <div class="hot-rank">3</div>
+                        <div class="hot-content">
+                            <h3 class="hot-title">与清华大学共建AI联合实验室</h3>
+                            <div class="hot-meta">
+                                <span class="hot-date">2025-10-30</span>
+                                <span class="hot-views">
+                                    <i class="far fa-eye"></i> 1856
+                                </span>
+                            </div>
+                        </div>
+                        <a href="news-detail.html?id=3" class="hot-link">查看</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 订阅区块 -->
+        <section class="subscribe-section">
+            <div class="container">
+                <div class="subscribe-content">
+                    <div class="subscribe-icon">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <div class="subscribe-info">
+                        <h3>订阅新闻资讯</h3>
+                        <p>第一时间获取最新产品信息、技术分享和行业动态</p>
+                    </div>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="请输入您的电子邮箱" required>
+                        <button type="submit" class="subscribe-btn">订阅</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   <footer class="site-footer">
+    <div class="footer-top">
+        <div class="container">
+            <!-- 4栏网格 -->
+            <div class="footer-grid">
+                <!-- 栏1：关于我们 -->
+                <div class="footer-column">
+                    <h3 class="footer-title">
+                        <i class="fas fa-building"></i>
+                        关于我们
+                    </h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">公司简介</a></li>
+                        <li><a href="about.html#culture">企业文化</a></li>
+                        <li><a href="about.html#honor">荣誉资质</a></li>
+                        <li><a href="about.html#team">团队介绍</a></li>
+                        <li><a href="jobs.html">加入我们</a></li>
+                        <li><a href="news.html">新闻动态</a></li>
+                    </ul>
+                    
+                    <div class="company-intro">
+                        <p>智云科技成立于2015年，专注于为企业提供云计算、数据安全、人工智能等数字化转型解决方案。</p>
+                    </div>
+                </div>
+
+                <!-- 栏2：产品服务 -->
+                <div class="footer-column">
+                    <h3 class="footer-title">
+                        <i class="fas fa-cube"></i>
+                        产品服务
+                    </h3>
+                    <ul class="footer-links">
+                        <li><a href="product.html#cloud">云计算服务</a></li>
+                        <li><a href="product.html#security">数据安全</a></li>
+                        <li><a href="product.html#ai">AI智能平台</a></li>
+                        <li><a href="product.html#hybrid">混合云解决方案</a></li>
+                        <li><a href="product.html#storage">云存储</a></li>
+                        <li><a href="product.html#backup">数据备份与容灾</a></li>
+                    </ul>
+                    
+                    <div class="product-hotline">
+                        <div class="hotline-item">
+                            <i class="fas fa-headset"></i>
+                            <div>
+                                <div class="hotline-label">产品咨询</div>
+                                <div class="hotline-number">400-888-1234</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 栏3：解决方案 -->
+                <div class="footer-column">
+                    <h3 class="footer-title">
+                        <i class="fas fa-lightbulb"></i>
+                        解决方案
+                    </h3>
+                    <ul class="footer-links">
+                        <li><a href="solutions.html#finance">金融行业解决方案</a></li>
+                        <li><a href="solutions.html#education">教育行业解决方案</a></li>
+                        <li><a href="solutions.html#medical">医疗行业解决方案</a></li>
+                        <li><a href="solutions.html#government">政府行业解决方案</a></li>
+                        <li><a href="solutions.html#manufacturing">制造业解决方案</a></li>
+                        <li><a href="solutions.html#retail">零售业解决方案</a></li>
+                    </ul>
+                    
+                    <div class="solution-tags">
+                        <span class="solution-tag">数字化转型</span>
+                        <span class="solution-tag">上云咨询</span>
+                        <span class="solution-tag">架构优化</span>
+                        <span class="solution-tag">安全评估</span>
+                    </div>
+                </div>
+
+                <!-- 栏4：联系我们 -->
+                <div class="footer-column">
+                    <h3 class="footer-title">
+                        <i class="fas fa-address-card"></i>
+                        联系我们
+                    </h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <div class="contact-label">总部地址</div>
+                                <div class="contact-value">北京市海淀区中关村软件园A座18层</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <div class="contact-label">服务热线</div>
+                                <div class="contact-value">400-888-5678</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <div class="contact-label">商务合作</div>
+                                <div class="contact-value">business@zhiyun-tech.com</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <div class="contact-label">工作时间</div>
+                                <div class="contact-value">周一至周五 9:00-18:00</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+              
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 社交媒体和工具 -->
+    <div class="footer-middle">
+        <div class="container">
+            <div class="footer-middle-content">
+                <!-- 社交媒体 -->
+                <div class="social-media">
+                    <h4 class="social-title">关注我们</h4>
+                    <div class="social-icons">
+                        <a href="https://weibo.com" class="social-icon" title="微博">
+                            <i class="fab fa-weibo"></i>
+                        </a>
+                        <a href="https://weixin.com" class="social-icon" title="微信公众号">
+                            <i class="fab fa-weixin"></i>
+                        </a>
+                        <a href="https://linkedin.com" class="social-icon" title="领英">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com" class="social-icon" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://twitter.com" class="social-icon" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+             
+                
+                <!-- 网站工具 -->
+                <div class="footer-tools">
+                    <a href="sitemap.html" class="footer-tool">
+                        <i class="fas fa-sitemap"></i>
+                        网站地图
+                    </a>
+                    <a href="help.html" class="footer-tool">
+                        <i class="fas fa-question-circle"></i>
+                        帮助中心
+                    </a>
+                    <a href="download.html" class="footer-tool">
+                        <i class="fas fa-download"></i>
+                        资料下载
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 版权信息 -->
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="footer-bottom-content">
+                <div class="copyright">
+                    <p>&copy; 2015-2025 智云科技有限公司 版权所有</p>
+                    <p>京ICP备202500001号 | 京公网安备 11010802012345号</p>
+                </div>
+                
+                <div class="footer-legal">
+                    <a href="privacy.html">隐私政策</a>
+                    <span class="separator">|</span>
+                    <a href="terms.html">使用条款</a>
+                    <span class="separator">|</span>
+                    <a href="disclaimer.html">免责声明</a>
+                    <span class="separator">|</span>
+                    <a href="cookies.html">Cookie政策</a>
+                </div>
+                
+                <div class="footer-security">
+                    <div class="security-badges">
+                        <span class="security-badge" title="可信网站认证">
+                            <i class="fas fa-shield-alt"></i>
+                            可信网站
+                        </span>
+                        <span class="security-badge" title="SSL安全加密">
+                            <i class="fas fa-lock"></i>
+                            SSL加密
+                        </span>
+                        <span class="security-badge" title="ISO27001认证">
+                            <i class="fas fa-certificate"></i>
+                            ISO27001
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/news.js"></script>
+</body>
+</html>
